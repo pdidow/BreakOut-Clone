@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PipelineBuildEvent xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <SourceFile>C:/Users/peter/source/repos/MonoGameBreakOutClone/Content/Sounds/ping_pong_8bit_peeeeeep.wav</SourceFile>
+  <SourceTime>2025-10-18T05:22:36.1640204-06:00</SourceTime>
+  <DestFile>C:/Users/peter/source/repos/MonoGameBreakOutClone/Content/bin/DesktopGL/Sounds/ping_pong_8bit_peeeeeep.xnb</DestFile>
+  <DestTime>2025-10-18T05:37:11.1048228-06:00</DestTime>
+  <Importer>WavImporter</Importer>
+  <ImporterTime>2024-08-16T11:05:56-06:00</ImporterTime>
+  <Processor>SoundEffectProcessor</Processor>
+  <ProcessorTime>2024-08-16T11:05:56-06:00</ProcessorTime>
+  <Parameters>
+    <Key>Quality</Key>
+    <Value>Best</Value>
+  </Parameters>
+  <Dependencies />
+  <BuildAsset />
+  <BuildOutput />
+</PipelineBuildEvent>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SourceFileCollection xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Profile>Reach</Profile>
+  <Platform>DesktopGL</Platform>
+  <Config />
+  <SourceFiles>
+    <File>C:/Users/peter/source/repos/MonoGameBreakOutClone/Content/ball.png</File>
+    <File>C:/Users/peter/source/repos/MonoGameBreakOutClone/Content/paddle.png</File>
+    <File>C:/Users/peter/source/repos/MonoGameBreakOutClone/Content/PowerUpSpriteSheet.png</File>
+    <File>C:/Users/peter/source/repos/MonoGameBreakOutClone/Content/scorefont.spritefont</File>
+    <File>C:/Users/peter/source/repos/MonoGameBreakOutClone/Content/Sounds/ping_pong_8bit_beeep.wav</File>
+    <File>C:/Users/peter/source/repos/MonoGameBreakOutClone/Content/Sounds/ping_pong_8bit_peeeeeep.wav</File>
+    <File>C:/Users/peter/source/repos/MonoGameBreakOutClone/Content/Sounds/ping_pong_8bit_plop.wav</File>
+  </SourceFiles>
+  <DestFiles>
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+  </DestFiles>
+</SourceFileCollection>
